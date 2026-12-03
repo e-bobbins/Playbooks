@@ -2,23 +2,23 @@
 
 This page is the overview of the module. It is written for high school students and their teachers who want to use AI to get real work done. No technical background is assumed, and all you need is a device and a browser.
 
-The promise is one way of working that you can apply in any subject, with any tool, in any year. The tools will change. Models are replaced, products are renamed, and workflows appear and disappear. The way you approach a problem with an [LLM](what-is-an-llm.md) in the loop does not change, because it rests on how you think rather than on which product you opened. Nothing on this page ties you to one vendor, one model, or one workflow. When a tool offers a proprietary way of working, treat it as one arrangement of the ideas here, never as the way.
+The promise is one way of working that you can apply in any subject, with any tool, in any year. The tools will change. Models are replaced, products are renamed, and workflows appear and disappear. The way you approach a problem with an [LLM](what-is-an-llm.md) in the loop does not change, because it rests on how you think rather than on what app or website you use. Nothing on this page ties you to one vendor, one model, or one workflow. When a tool offers a proprietary way of working, treat it as one way of getting work done, never as the **only** way to get work done.
 
 ## The problem-solving loop with AI
 
-Solving a problem with AI is a loop you run, not a button you press. The loop has five steps.
+Solving a problem with AI is a loop you design run, not a magic button you press. A good loop has five steps.
 
-1. **State the problem.** Write it as one sentence with the constraints attached. "I need to explain photosynthesis to a ninth-grade class in ten minutes, using only the equipment in the lab." If you cannot write that sentence, the AI will fill the missing parts with guesses, and every later step inherits them. Deciding what you want is your job, and it is the step people skip most often.
+1. **State the problem.** Write it as one sentence with the constraints attached. "Explain cellular mitosis without spoon-feeding it to me, and include how I might be able to experiment with it using only the equipment in our lab." If you cannot write that sentence, the AI will fill the missing parts with guesses, and every later step inherits them. Deciding what you want is your job, and it is the step people skip most often. Another term for this is "spec based building." You design a specification and keep it in mind when working with an AI. The point isn't to have every detail worked out, or even know the exact way you want to actually execute your goal. Your job is to have the end goal(s) in mind and make sure the direction of your question or project is steered in that direction.
 
-2. **Check what you actually know.** Before you ask anything, split your knowledge into two lists: facts you could point to a source for, and assumptions you hold. The first list is material you can hand the AI with confidence. The second list is where errors will come from, so name it now rather than discover it later.
+2. **Check what you actually know.** Before you ask anything, split your knowledge into two lists: facts you could point to a source for, and guesses you have. The first list is something that's more set-in-stone that you can hand to the AI with confidence. The second list is where errors will probably come from, so name it now rather than discover it later. 
 
 3. **Use the AI as an instrument.** Treat the model the way you treat a power tool: it multiplies the work you put in, but it does not choose the project, and it cannot tell a good result from a bad one. An LLM predicts plausible text. It does not look up facts, and it does not check your work. You bring the judgment. The quality of what comes out is set mostly by the quality of what goes in: a clear statement of the problem, the facts from step 2, and a description of the answer you need. That input is your [prompt](what-is-prompting.md), and shaping it well is the core skill of this module.
 
-4. **Verify the result.** Read the answer as a draft written by someone who has never met you and cannot see your situation. Check every claim that matters against a source you trust: your textbook, official documentation, the original data. The model can be confidently wrong, and the confident parts are the ones to check first. A claim your answer depends on stays unverified until you have seen the source yourself.
+4. **Verify the result.** Read the answer as a draft written by someone who has never met you and cannot see your situation. Check every claim that matters against a source you trust: your textbook, official documentation, the original data. The model can be confidently wrong, and the confident parts are the ones to check first. A claim your answer depends on stays unchecked until you have seen the source yourself. You can also build safeguards that protect against the model being confidently wrong, such as having it do a verification check. This does not mean you can be "hands off" though. **Always check the finished work of any model you use and verify that it is correct and matches what is required without made-up ideas or facts.**
 
-5. **Iterate.** When the answer misses, name what went wrong before you ask again. Was background missing? Was the output the wrong shape? Was a fact false? Start a fresh request that includes what you learned, and compare the new answer with the old one.
+5. **Iterate.** When the answer is wrong, name what went wrong before you ask again. Was background info missing? Was the output put in the wrong format? Was a fact false? Start a fresh request that includes what you learned, and compare the new answer with the old one.
 
-After two passes the loop stops feeling like a procedure and starts feeling like how you work. The loop is the transferable part. Every tool-specific workflow you will ever meet is some arrangement of these five steps, which is why the series teaches the steps and treats each product as an example.
+After practicing a few times, the loop stops feeling like a procedure and starts feeling like how you work. The loop is the part you can mix and match with different models and apps. Every tool-specific workflow you will ever use is some arrangement of these five steps, which is why the series teaches the steps and treats each tool as an example.
 
 ## Your learning path
 
@@ -52,27 +52,29 @@ The module has eleven pages. Read them in this order, because each page defines 
 
 11. [How and why to use a harness](how-and-why-to-use-a-harness.md) explains the software layer that runs the agent loop and when you need one.
 
-The order matters less than the habit it builds. After these pages you should be able to look at any new AI product and map what it does onto terms you already know, without waiting for a tutorial to tell you what it is.
+The order matters less than the habit it builds. After these pages you should be able to look at any new AI tool and map what it does onto what you already know, without waiting for a tutorial to tell you what it is or how to use it.
 
 ## Using AI safely
 
-A plain chatbot can only write text at you. An agent can act: search the web, read and write files, send messages, run code. That difference is where safety lives. The risk is not that the model has intentions. It is that a tool with permissions can do damage efficiently while trying to be helpful. Three habits cover most of the risk.
+A plain chatbot can only write text at you. An agent can act: search the web, read and write files, send messages, run code. That difference is how you manage the safety guardrails. The risk is not that the model has bad intentions. It is that a tool with permissions can do damage while trying to be helpful. Three habits cover most of the risk when using agentic tools:
 
-**Scope the task before you grant anything.** Decide what the task actually requires before you look at what the tool offers. A task that only needs reading does not need write access. A task about today's homework does not need access to your whole file system. If you cannot say what a task needs, that is a sign to stay in plain chat until you can.
+**Define and scope the task before you grant anything.** Decide what the task actually requires before you look at what the tool offers. A task that only needs reading does not need write access. A task about today's homework does not need access to your whole file system. If you cannot say what a task needs, that is a sign to stay in plain chat until you can.
 
 **Grant the minimum.** When a tool asks for permissions, give the narrowest set that completes the task, and prefer read access over write access. If a browsing agent offers to act on every site when your task concerns one page, narrow it to that page. Revoking access costs minutes. Undone damage can cost days.
 
-**Review what happened.** After an agent runs, look at what it did, not at what it produced. Most agent tools keep a log of tool calls. Read the log: which files changed, which sites were visited, what was sent where. A result that looks right can still contain actions you would not have approved.
+**Review what happened.** After an agent runs, look at what and how it did, not just what it produced. Most agent tools keep a log of tool calls. Read the log: which files changed, which sites were visited, what was sent where. A result that looks right can still contain actions you would not have approved. If you feel unsure about looking at logs, you can have a fresh session or dedicated agent that can help you review the data.
 
-One more habit takes no setup. Text you paste into a tool can leave your control, so do not paste private information about yourself or anyone else into a tool whose data handling you have not checked.
+One more habit takes no setup. However, text you paste into a tool can leave your control, so do not paste private information about yourself or anyone else into a tool whose data handling you have not checked.
+
+---
 
 ## For teachers
 
 The module works as a short unit or as reference material spread across a term. A workable split is two class periods for the basics pages, two more for the starting-to-use pages, and the productive-use pages as guided projects where each student builds one small thing.
 
-Two priorities, in this order. First, verification habits over tool skills. The tools your students learn this year will be replaced by the time they graduate, but checking a claim against a source survives every tool change. Require the source for every AI-assisted claim in graded work, and grade the checking, not the fluency of the prose. Second, teach the loop rather than a list of product features. Features differ per product; the loop is the same everywhere.
+Two priorities, in this order. First, verification habits over tool skills. The tools your students learn this year will *probably be replaced* by the time they graduate, but checking a claim against a source survives every tool change. Learning how to critically think about structuring goals and how to do effective problem solving is also something that lives well beyond a new model being released. Require the source for every AI-assisted claim in graded work, and grade the checking, not the fluency of the prose. Second, teach the loop rather than a list of product features. Features differ per product; the loop is the same everywhere. Third, emphasize that work with AI needs to be focused on ***"human in the loop"*** work. AI models and agents *are not* a magic silver bullet that miraculously solves every problem or will correctly answer every question. 
 
-For assessment, ask each student to pick a problem from their own life or coursework, run the full loop from the first section, and hand in the record: the stated problem, the split between known facts and assumptions, the requests they made, the verification notes, and what changed between attempts. That record shows the skill worth grading, and it works with whatever AI tool the student has access to.
+For assessment, ask each student to pick a problem from their own life or coursework, run the full loop from the first section, and hand in what they record: the stated problem, the split between known facts and assumptions, the requests they made, the verification notes, and what changed between attempts. That record shows the skill worth grading, and it works with whatever AI tool the student has access to.
 
 ## Where to learn more
 
