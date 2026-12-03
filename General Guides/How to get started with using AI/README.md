@@ -10,7 +10,7 @@ Solving problems will be the theme of this course because AI will always be chan
 
 ## What you need to get started
 
-You do not need to know how to code or have any technical expertise with using AI or knowing what AI is. All you need ss a willingness to be curious and be willing to solve problems both on your own and with AI. This is designed for everyone regardless of your technical expertise or knowledge. 
+You do not need to know how to code or have any technical expertise with using AI or knowing what AI is. All you need is a willingness to be curious and be willing to solve problems both on your own and with AI. This is designed for everyone regardless of your technical expertise or knowledge. 
 
 All you'll need is a device, (computer or phone) a browser, and that's basically it. We'll be walking you through how to use specific AI models and tools. If things change (which is very likely) we will do our best to make sure that this is kept up to date. 
 
