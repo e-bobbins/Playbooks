@@ -95,11 +95,9 @@ For students and teachers:
 
 ## Do this
 
-- Open the [Cloudflare AI playground](https://playground.ai.cloudflare.com/), write one prompt that matters to you, and run it against three different models. Compare the answers on substance, not on style. Notice that the model is not the method: your prompt and your verification did the real work.
-- Follow the [agent loop lesson](https://tinyagents.dev/learn/agent-loop) to watch a model request become a tool call and a result. It makes the difference between chat and an agent concrete in a few minutes.
-- Explore [MLU Explain](https://mlu-explain.github.io/), a set of interactive visual essays on how models learn and decide. Work through one essay on a topic you have met on this path.
+- Open the [Cloudflare AI playground](https://playground.ai.cloudflare.com/), write one prompt that matters to you, and run it against three different models. Compare the answers on substance, not on style. Notice that the model is not the method: your prompt and your verification are what drive the real work.
 
-Tool-agnostic task: pick one real problem from your own week, schoolwork or otherwise. Run the full loop on it. Write the problem as one sentence with constraints. List what you know and what you assume. Work with whatever AI you already have until you have a usable answer. Verify the claims your answer depends on against real sources. Write down what you changed between attempts and why. Keep that record; it is the concrete proof that you can solve problems with AI, and it transfers to the next tool unchanged.
+Tool-agnostic task: pick one real problem from your own week, schoolwork or otherwise. Run the full loop on it. Write the problem as one sentence with constraints. List what you know and what you assume. Work with whatever AI you already have until you have a usable answer. Verify the claims your answer depends on against real sources. Write down what you changed between attempts and why. Keep that record; it is the concrete proof that you can solve problems with AI, and it is something that transfers to the next tool unchanged.
 
 ## Where to next
 
