@@ -1,0 +1,41 @@
+site_name: Playbooks
+site_description: A playbook library for Cybersecurity, Web Dev, and AI Development students.
+site_url: https://e-bobbins.github.io/Playbooks/
+
+# The workflow copies the real content (General Guides, Cybersecurity, etc.)
+# into this folder before building, so the content in the repo root stays
+# the single source of truth.
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+repo_url: https://github.com/e-bobbins/Playbooks
+edit_uri: edit/main/
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - tables
+  - toc:
+      permalink: true
